@@ -1,0 +1,781 @@
+{
+ "title": "The Missing Key",
+ "level": "A2+",
+ "genre": "mystery",
+ "paragraphs": [
+  [
+   {
+    "surface": "Every"
+   },
+   {
+    "surface": "morning",
+    "lemma": "morning",
+    "pos": "noun",
+    "tr_in_context": "sabah",
+    "tr_lemma": "sabah",
+    "ipa": "ˈmɔːrnɪŋ"
+   },
+   {
+    "surface": ","
+   },
+   {
+    "surface": "Emma"
+   },
+   {
+    "surface": "left",
+    "lemma": "leave",
+    "pos": "verb",
+    "form": "past tense",
+    "tr_in_context": "çıktı",
+    "tr_lemma": "çıkmak, ayrılmak",
+    "ipa": "left"
+   },
+   {
+    "surface": "her"
+   },
+   {
+    "surface": "house",
+    "lemma": "house",
+    "pos": "noun",
+    "tr_in_context": "ev",
+    "tr_lemma": "ev",
+    "ipa": "haʊs"
+   },
+   {
+    "surface": "at"
+   },
+   {
+    "surface": "eight"
+   },
+   {
+    "surface": "o'clock"
+   },
+   {
+    "surface": "."
+   },
+   {
+    "surface": "But"
+   },
+   {
+    "surface": "on"
+   },
+   {
+    "surface": "Monday"
+   },
+   {
+    "surface": ","
+   },
+   {
+    "surface": "she"
+   },
+   {
+    "surface": "could"
+   },
+   {
+    "surface": "not"
+   },
+   {
+    "surface": "find",
+    "lemma": "find",
+    "pos": "verb",
+    "tr_in_context": "bulmak",
+    "tr_lemma": "bulmak",
+    "ipa": "faɪnd"
+   },
+   {
+    "surface": "her"
+   },
+   {
+    "surface": "key",
+    "lemma": "key",
+    "pos": "noun",
+    "tr_in_context": "anahtar",
+    "tr_lemma": "anahtar",
+    "ipa": "kiː"
+   },
+   {
+    "surface": "."
+   },
+   {
+    "surface": "She"
+   },
+   {
+    "surface": "searched",
+    "lemma": "search",
+    "pos": "verb",
+    "form": "past tense",
+    "tr_in_context": "aradı",
+    "tr_lemma": "aramak",
+    "role": "new",
+    "ipa": "sɜːrtʃt"
+   },
+   {
+    "surface": "the"
+   },
+   {
+    "surface": "kitchen",
+    "lemma": "kitchen",
+    "pos": "noun",
+    "tr_in_context": "mutfak",
+    "tr_lemma": "mutfak",
+    "ipa": "ˈkɪtʃɪn"
+   },
+   {
+    "surface": ","
+   },
+   {
+    "surface": "the"
+   },
+   {
+    "surface": "bedroom",
+    "lemma": "bedroom",
+    "pos": "noun",
+    "tr_in_context": "yatak odası",
+    "tr_lemma": "yatak odası",
+    "ipa": "ˈbedruːm"
+   },
+   {
+    "surface": "and"
+   },
+   {
+    "surface": "even",
+    "lemma": "even",
+    "pos": "adverb",
+    "tr_in_context": "bile",
+    "tr_lemma": "bile",
+    "ipa": "ˈiːvn"
+   },
+   {
+    "surface": "the"
+   },
+   {
+    "surface": "garden",
+    "lemma": "garden",
+    "pos": "noun",
+    "tr_in_context": "bahçe",
+    "tr_lemma": "bahçe",
+    "ipa": "ˈɡɑːrdn"
+   },
+   {
+    "surface": "."
+   }
+  ],
+  [
+   {
+    "surface": "“"
+   },
+   {
+    "surface": "This"
+   },
+   {
+    "surface": "is"
+   },
+   {
+    "surface": "strange",
+    "lemma": "strange",
+    "pos": "adjective",
+    "tr_in_context": "tuhaf",
+    "tr_lemma": "tuhaf, garip",
+    "role": "review",
+    "ipa": "streɪndʒ"
+   },
+   {
+    "surface": ","
+   },
+   {
+    "surface": "”"
+   },
+   {
+    "surface": "she"
+   },
+   {
+    "surface": "thought",
+    "lemma": "think",
+    "pos": "verb",
+    "form": "past tense",
+    "tr_in_context": "düşündü",
+    "tr_lemma": "düşünmek",
+    "ipa": "θɔːt"
+   },
+   {
+    "surface": "."
+   },
+   {
+    "surface": "“"
+   },
+   {
+    "surface": "I"
+   },
+   {
+    "surface": "always",
+    "lemma": "always",
+    "pos": "adverb",
+    "tr_in_context": "her zaman",
+    "tr_lemma": "her zaman",
+    "ipa": "ˈɔːlweɪz"
+   },
+   {
+    "surface": "put",
+    "lemma": "put",
+    "pos": "verb",
+    "tr_in_context": "koyarım",
+    "tr_lemma": "koymak",
+    "ipa": "pʊt"
+   },
+   {
+    "surface": "it"
+   },
+   {
+    "surface": "on"
+   },
+   {
+    "surface": "the"
+   },
+   {
+    "surface": "small",
+    "lemma": "small",
+    "pos": "adjective",
+    "tr_in_context": "küçük",
+    "tr_lemma": "küçük",
+    "ipa": "smɔːl"
+   },
+   {
+    "surface": "table",
+    "lemma": "table",
+    "pos": "noun",
+    "tr_in_context": "masa",
+    "tr_lemma": "masa",
+    "ipa": "ˈteɪbl"
+   },
+   {
+    "surface": "near",
+    "lemma": "near",
+    "pos": "preposition",
+    "tr_in_context": "yanındaki",
+    "tr_lemma": "yakınında",
+    "ipa": "nɪr"
+   },
+   {
+    "surface": "the"
+   },
+   {
+    "surface": "door",
+    "lemma": "door",
+    "pos": "noun",
+    "tr_in_context": "kapı",
+    "tr_lemma": "kapı",
+    "ipa": "dɔːr"
+   },
+   {
+    "surface": "."
+   },
+   {
+    "surface": "”"
+   },
+   {
+    "surface": "Her"
+   },
+   {
+    "surface": "neighbour",
+    "lemma": "neighbour",
+    "pos": "noun",
+    "tr_in_context": "komşusu",
+    "tr_lemma": "komşu",
+    "role": "reinforce",
+    "ipa": "ˈneɪbər"
+   },
+   {
+    "surface": ","
+   },
+   {
+    "surface": "Mr"
+   },
+   {
+    "surface": "Brown"
+   },
+   {
+    "surface": ","
+   },
+   {
+    "surface": "was"
+   },
+   {
+    "surface": "watering",
+    "lemma": "water",
+    "pos": "verb",
+    "form": "-ing form",
+    "tr_in_context": "suluyordu",
+    "tr_lemma": "sulamak",
+    "ipa": "ˈwɔːtərɪŋ"
+   },
+   {
+    "surface": "his"
+   },
+   {
+    "surface": "flowers",
+    "lemma": "flower",
+    "pos": "noun",
+    "form": "plural",
+    "tr_in_context": "çiçeklerini",
+    "tr_lemma": "çiçek",
+    "ipa": "ˈflaʊərz"
+   },
+   {
+    "surface": "outside",
+    "lemma": "outside",
+    "pos": "adverb",
+    "tr_in_context": "dışarıda",
+    "tr_lemma": "dışarıda",
+    "ipa": "ˌaʊtˈsaɪd"
+   },
+   {
+    "surface": "."
+   },
+   {
+    "surface": "He"
+   },
+   {
+    "surface": "noticed",
+    "lemma": "notice",
+    "pos": "verb",
+    "form": "past tense",
+    "tr_in_context": "fark etti",
+    "tr_lemma": "fark etmek",
+    "role": "new",
+    "ipa": "ˈnoʊtɪst"
+   },
+   {
+    "surface": "that"
+   },
+   {
+    "surface": "she"
+   },
+   {
+    "surface": "looked",
+    "lemma": "look",
+    "pos": "verb",
+    "form": "past tense",
+    "tr_in_context": "görünüyordu",
+    "tr_lemma": "görünmek, bakmak",
+    "ipa": "lʊkt"
+   },
+   {
+    "surface": "worried",
+    "lemma": "worried",
+    "pos": "adjective",
+    "tr_in_context": "endişeli",
+    "tr_lemma": "endişeli",
+    "role": "new",
+    "ipa": "ˈwɜːrid"
+   },
+   {
+    "surface": "."
+   }
+  ],
+  [
+   {
+    "surface": "“"
+   },
+   {
+    "surface": "Are"
+   },
+   {
+    "surface": "you"
+   },
+   {
+    "surface": "looking",
+    "lemma": "look for",
+    "pos": "phrasal verb",
+    "form": "-ing form",
+    "tr_in_context": "arıyor musun",
+    "tr_lemma": "aramak",
+    "ipa": "ˈlʊkɪŋ"
+   },
+   {
+    "surface": "for"
+   },
+   {
+    "surface": "something"
+   },
+   {
+    "surface": "?"
+   },
+   {
+    "surface": "”"
+   },
+   {
+    "surface": "he"
+   },
+   {
+    "surface": "asked",
+    "lemma": "ask",
+    "pos": "verb",
+    "form": "past tense",
+    "tr_in_context": "sordu",
+    "tr_lemma": "sormak",
+    "ipa": "æskt"
+   },
+   {
+    "surface": "."
+   },
+   {
+    "surface": "Emma"
+   },
+   {
+    "surface": "explained",
+    "lemma": "explain",
+    "pos": "verb",
+    "form": "past tense",
+    "tr_in_context": "açıkladı",
+    "tr_lemma": "açıklamak",
+    "role": "reinforce",
+    "ipa": "ɪkˈspleɪnd"
+   },
+   {
+    "surface": "the"
+   },
+   {
+    "surface": "problem",
+    "lemma": "problem",
+    "pos": "noun",
+    "tr_in_context": "sorunu",
+    "tr_lemma": "sorun",
+    "ipa": "ˈprɑːbləm"
+   },
+   {
+    "surface": "."
+   },
+   {
+    "surface": "Mr"
+   },
+   {
+    "surface": "Brown"
+   },
+   {
+    "surface": "smiled",
+    "lemma": "smile",
+    "pos": "verb",
+    "form": "past tense",
+    "tr_in_context": "gülümsedi",
+    "tr_lemma": "gülümsemek",
+    "ipa": "smaɪld"
+   },
+   {
+    "surface": "and"
+   },
+   {
+    "surface": "pointed",
+    "lemma": "point",
+    "pos": "verb",
+    "form": "past tense",
+    "tr_in_context": "işaret etti",
+    "tr_lemma": "işaret etmek",
+    "role": "reinforce",
+    "ipa": "ˈpɔɪntɪd"
+   },
+   {
+    "surface": "at"
+   },
+   {
+    "surface": "her"
+   },
+   {
+    "surface": "bag",
+    "lemma": "bag",
+    "pos": "noun",
+    "tr_in_context": "çantası",
+    "tr_lemma": "çanta",
+    "ipa": "bæɡ"
+   },
+   {
+    "surface": "."
+   },
+   {
+    "surface": "A"
+   },
+   {
+    "surface": "shiny",
+    "lemma": "shiny",
+    "pos": "adjective",
+    "tr_in_context": "parlak",
+    "tr_lemma": "parlak",
+    "role": "new",
+    "ipa": "ˈʃaɪni"
+   },
+   {
+    "surface": "key",
+    "lemma": "key",
+    "pos": "noun",
+    "tr_in_context": "anahtar",
+    "tr_lemma": "anahtar",
+    "ipa": "kiː"
+   },
+   {
+    "surface": "was"
+   },
+   {
+    "surface": "hanging",
+    "lemma": "hang",
+    "pos": "verb",
+    "form": "-ing form",
+    "tr_in_context": "asılı duruyordu",
+    "tr_lemma": "asmak, asılı durmak",
+    "ipa": "ˈhæŋɪŋ"
+   },
+   {
+    "surface": "from"
+   },
+   {
+    "surface": "the"
+   },
+   {
+    "surface": "side",
+    "lemma": "side",
+    "pos": "noun",
+    "tr_in_context": "yan",
+    "tr_lemma": "yan, kenar",
+    "ipa": "saɪd"
+   },
+   {
+    "surface": "pocket",
+    "lemma": "pocket",
+    "pos": "noun",
+    "tr_in_context": "cep",
+    "tr_lemma": "cep",
+    "ipa": "ˈpɑːkɪt"
+   },
+   {
+    "surface": "."
+   }
+  ],
+  [
+   {
+    "surface": "Emma"
+   },
+   {
+    "surface": "laughed",
+    "lemma": "laugh",
+    "pos": "verb",
+    "form": "past tense",
+    "tr_in_context": "güldü",
+    "tr_lemma": "gülmek",
+    "ipa": "læft"
+   },
+   {
+    "surface": "."
+   },
+   {
+    "surface": "She"
+   },
+   {
+    "surface": "had"
+   },
+   {
+    "surface": "put",
+    "lemma": "put",
+    "pos": "verb",
+    "form": "past participle",
+    "tr_in_context": "koymuştu",
+    "tr_lemma": "koymak",
+    "ipa": "pʊt"
+   },
+   {
+    "surface": "it"
+   },
+   {
+    "surface": "there"
+   },
+   {
+    "surface": "last"
+   },
+   {
+    "surface": "night"
+   },
+   {
+    "surface": ","
+   },
+   {
+    "surface": "because"
+   },
+   {
+    "surface": "she"
+   },
+   {
+    "surface": "wanted",
+    "lemma": "want",
+    "pos": "verb",
+    "form": "past tense",
+    "tr_in_context": "istedi",
+    "tr_lemma": "istemek",
+    "ipa": "ˈwɑːntɪd"
+   },
+   {
+    "surface": "to"
+   },
+   {
+    "surface": "remember",
+    "lemma": "remember",
+    "pos": "verb",
+    "tr_in_context": "hatırlamak",
+    "tr_lemma": "hatırlamak",
+    "ipa": "rɪˈmembər"
+   },
+   {
+    "surface": "it"
+   },
+   {
+    "surface": "."
+   },
+   {
+    "surface": "“"
+   },
+   {
+    "surface": "Sometimes",
+    "lemma": "sometimes",
+    "pos": "adverb",
+    "tr_in_context": "bazen",
+    "tr_lemma": "bazen",
+    "ipa": "ˈsʌmtaɪmz"
+   },
+   {
+    "surface": "the"
+   },
+   {
+    "surface": "answer",
+    "lemma": "answer",
+    "pos": "noun",
+    "tr_in_context": "cevap",
+    "tr_lemma": "cevap",
+    "ipa": "ˈænsər"
+   },
+   {
+    "surface": "is"
+   },
+   {
+    "surface": "closer",
+    "lemma": "close",
+    "pos": "adjective",
+    "form": "comparative",
+    "tr_in_context": "daha yakın",
+    "tr_lemma": "yakın",
+    "ipa": "ˈkloʊsər"
+   },
+   {
+    "surface": "than"
+   },
+   {
+    "surface": "we"
+   },
+   {
+    "surface": "think",
+    "lemma": "think",
+    "pos": "verb",
+    "tr_in_context": "düşünüyoruz",
+    "tr_lemma": "düşünmek",
+    "ipa": "θɪŋk"
+   },
+   {
+    "surface": ","
+   },
+   {
+    "surface": "”"
+   },
+   {
+    "surface": "said",
+    "lemma": "say",
+    "pos": "verb",
+    "form": "past tense",
+    "tr_in_context": "dedi",
+    "tr_lemma": "demek, söylemek",
+    "ipa": "sed"
+   },
+   {
+    "surface": "Mr"
+   },
+   {
+    "surface": "Brown"
+   },
+   {
+    "surface": "."
+   },
+   {
+    "surface": "Emma"
+   },
+   {
+    "surface": "thanked",
+    "lemma": "thank",
+    "pos": "verb",
+    "form": "past tense",
+    "tr_in_context": "teşekkür etti",
+    "tr_lemma": "teşekkür etmek",
+    "ipa": "θæŋkt"
+   },
+   {
+    "surface": "him"
+   },
+   {
+    "surface": "and"
+   },
+   {
+    "surface": "finally",
+    "lemma": "finally",
+    "pos": "adverb",
+    "tr_in_context": "sonunda",
+    "tr_lemma": "sonunda",
+    "ipa": "ˈfaɪnəli"
+   },
+   {
+    "surface": "walked",
+    "lemma": "walk",
+    "pos": "verb",
+    "form": "past tense",
+    "tr_in_context": "yürüdü",
+    "tr_lemma": "yürümek",
+    "ipa": "wɔːkt"
+   },
+   {
+    "surface": "to"
+   },
+   {
+    "surface": "the"
+   },
+   {
+    "surface": "bus"
+   },
+   {
+    "surface": "stop"
+   },
+   {
+    "surface": ","
+   },
+   {
+    "surface": "a"
+   },
+   {
+    "surface": "little"
+   },
+   {
+    "surface": "late",
+    "lemma": "late",
+    "pos": "adjective",
+    "tr_in_context": "geç",
+    "tr_lemma": "geç",
+    "ipa": "leɪt"
+   },
+   {
+    "surface": "but"
+   },
+   {
+    "surface": "happy",
+    "lemma": "happy",
+    "pos": "adjective",
+    "tr_in_context": "mutlu",
+    "tr_lemma": "mutlu",
+    "ipa": "ˈhæpi"
+   },
+   {
+    "surface": "."
+   }
+  ]
+ ]
+}
