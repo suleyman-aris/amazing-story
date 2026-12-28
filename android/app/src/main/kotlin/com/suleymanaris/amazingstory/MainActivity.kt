@@ -1,4 +1,4 @@
-package com.kisisel.hikaye_ingilizce
+package com.suleymanaris.amazingstory
 
 import io.flutter.embedding.android.FlutterActivity
 

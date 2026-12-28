@@ -68,6 +68,8 @@ dart analyze
 flutter test
 ```
 
+Sürüm etiketi (`v1.0.0` gibi) gönderilince [release.yml](.github/workflows/release.yml) imzalı Android App Bundle üretir. İmza anahtarı depoda değil, GitHub Secrets'tadır.
+
 ## Durum
 
 Uygulama Android'de ve test amacıyla web'de çalışır. Google Play sürümü hazırlanıyor, henüz yayında değil.
