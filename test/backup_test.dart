@@ -68,6 +68,19 @@ void main() {
     expect(await target.getSetting('tts_speed'), '0.8');
   });
 
+  // Exported before the application id changed. The new app installs next to
+  // the old one, so this file is the only way to carry the data over.
+  test('a backup from the old application id is imported', () async {
+    final raw =
+        File('test/fixtures/old_app_format1.json').readAsStringSync();
+    expect(await BackupService(target).import(raw),
+        (stories: 1, words: 2, days: 1));
+    expect(await target.getSetting('level'), 'B1');
+    expect(await target.getSetting('tts_speed'), '0.8');
+    expect([for (final w in await target.select(target.words).get()) w.lemma],
+        unorderedEquals(['search', 'strange']));
+  });
+
   test('the API key is never in a backup', () async {
     final raw = await BackupService(source).export();
     expect(raw.toLowerCase(), isNot(contains('api_key')));
