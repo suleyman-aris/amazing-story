@@ -35,7 +35,6 @@ dart run build_runner build   # lib/data/database.dart değişince
 dart analyze
 flutter test
 flutter run -d chrome --web-port 5050
-flutter build apk --release --target-platform android-arm64 --no-tree-shake-icons
 ```
 
 `lib/data/database.g.dart` commit'lenir; CI güncel olduğunu kontrol eder.
@@ -45,7 +44,14 @@ flutter build apk --release --target-platform android-arm64 --no-tree-shake-icon
 Windows Uygulama Denetimi bazı Flutter araçlarını engelliyor. İlkeyi aşmaya çalışma, aracı çağırmayan ayarı kullan:
 
 - `impellerc.exe` engellenirse: `flutter test --no-pub --no-test-assets`. Bu ayarda `ink_sparkle.frag` bulunamadığı için dokunma efekti kullanan 2 test düşer (`bottom_bars_test`: "floating bar reports the tapped tab", `sentence_translation_test`: "long press opens the sentence"). Başka bir test düşerse gerçek hatadır. Tam sonuç CI'dadır.
-- `font-subset.exe` engeli için `--no-tree-shake-icons`, x64 derleyicisi için yalnızca `android-arm64`.
+- Aynı engel yüzünden burada APK veya AAB derlenemez. Derleme GitHub Actions'ta yapılır.
+
+## Android sürümü
+
+- Uygulama kimliği `com.suleymanaris.amazingstory`. Dart paket adı ve yedek dosyasındaki `app` değeri `hikaye_ingilizce` olarak kalır; değişirse eski yedekler açılmaz.
+- Yükleme anahtarını kullanıcı kendi terminalinde `tool/create_upload_key.ps1` ile oluşturur. Anahtar depo dışında, `android/key.properties` git dışında durur.
+- Sürüm: `pubspec.yaml` içindeki `version` artırılır (`+` sonrası her Play yüklemesinde büyümeli), `main`'e birleşir, `v1.0.0` biçiminde etiket gönderilir. `release.yml` imzalı AAB ve APK'yı çalışmanın artifact'i olarak üretir.
+- CI her PR'da geçici bir anahtarla AAB derler.
 
 ## Kod düzeni
 
